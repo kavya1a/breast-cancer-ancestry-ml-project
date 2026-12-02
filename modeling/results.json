@@ -1,0 +1,1689 @@
+{
+ "n_genes": 5000,
+ "n_genes_no_pam50": 4960,
+ "tuning": {
+  "with_pam50": {
+   "logreg": [
+    {
+     "logisticregression__C": 0.001
+    },
+    0.856
+   ],
+   "rf": [
+    {
+     "max_features": 0.05,
+     "min_samples_leaf": 5
+    },
+    0.856
+   ]
+  },
+  "without_pam50": {
+   "logreg": [
+    {
+     "logisticregression__C": 0.001
+    },
+    0.851
+   ],
+   "rf": [
+    {
+     "max_features": 0.05,
+     "min_samples_leaf": 3
+    },
+    0.83
+   ]
+  }
+ },
+ "subtype": {
+  "logreg|with_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.868,
+     "balanced_accuracy": 0.866,
+     "recall": {
+      "LumA": 0.86,
+      "LumB": 0.78,
+      "Basal": 0.961,
+      "Her2": 1.0,
+      "Normal": 0.727
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.886,
+     "balanced_accuracy": 0.856,
+     "recall": {
+      "LumA": 0.885,
+      "LumB": 0.822,
+      "Basal": 1.0,
+      "Her2": 1.0,
+      "Normal": 0.571
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.906,
+     "balanced_accuracy": 0.928,
+     "recall": {
+      "LumA": 0.909,
+      "LumB": 0.833,
+      "Basal": 0.9,
+      "Her2": 1.0,
+      "Normal": 1.0
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.885,
+     "balanced_accuracy": 0.861,
+     "recall": {
+      "LumA": 0.884,
+      "LumB": 0.848,
+      "Basal": 0.965,
+      "Her2": 0.885,
+      "Normal": 0.722
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.894,
+     "balanced_accuracy": 0.866,
+     "recall": {
+      "LumA": 0.897,
+      "LumB": 0.859,
+      "Basal": 0.972,
+      "Her2": 0.894,
+      "Normal": 0.708
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.898,
+     "balanced_accuracy": 0.863,
+     "recall": {
+      "LumA": 0.838,
+      "LumB": 0.952,
+      "Basal": 0.971,
+      "Her2": 0.889,
+      "Normal": 0.667
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.897,
+      407
+     ],
+     "African": [
+      0.838,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.859,
+      149
+     ],
+     "African": [
+      0.952,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.972,
+      107
+     ],
+     "African": [
+      0.971,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.894,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.708,
+      24
+     ],
+     "African": [
+      0.667,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      365,
+      28,
+      0,
+      5,
+      9
+     ],
+     [
+      15,
+      128,
+      0,
+      6,
+      0
+     ],
+     [
+      0,
+      0,
+      104,
+      3,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      42,
+      0
+     ],
+     [
+      3,
+      1,
+      2,
+      1,
+      17
+     ]
+    ],
+    "African": [
+     [
+      31,
+      5,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      20,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      34,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      8,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      4
+     ]
+    ]
+   }
+  },
+  "rf|with_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.895,
+     "balanced_accuracy": 0.917,
+     "recall": {
+      "LumA": 0.847,
+      "LumB": 0.932,
+      "Basal": 0.98,
+      "Her2": 0.917,
+      "Normal": 0.909
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.918,
+     "balanced_accuracy": 0.952,
+     "recall": {
+      "LumA": 0.877,
+      "LumB": 0.956,
+      "Basal": 1.0,
+      "Her2": 0.929,
+      "Normal": 1.0
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.844,
+     "balanced_accuracy": 0.764,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.833,
+      "Basal": 1.0,
+      "Her2": 0.667,
+      "Normal": 0.5
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.891,
+     "balanced_accuracy": 0.841,
+     "recall": {
+      "LumA": 0.884,
+      "LumB": 0.904,
+      "Basal": 0.977,
+      "Her2": 0.859,
+      "Normal": 0.583
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.898,
+     "balanced_accuracy": 0.838,
+     "recall": {
+      "LumA": 0.904,
+      "LumB": 0.899,
+      "Basal": 0.972,
+      "Her2": 0.83,
+      "Normal": 0.583
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.861,
+     "balanced_accuracy": 0.814,
+     "recall": {
+      "LumA": 0.73,
+      "LumB": 0.952,
+      "Basal": 1.0,
+      "Her2": 0.889,
+      "Normal": 0.5
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.904,
+      407
+     ],
+     "African": [
+      0.73,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.899,
+      149
+     ],
+     "African": [
+      0.952,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.972,
+      107
+     ],
+     "African": [
+      1.0,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.83,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.583,
+      24
+     ],
+     "African": [
+      0.5,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      368,
+      30,
+      0,
+      3,
+      6
+     ],
+     [
+      13,
+      134,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      104,
+      1,
+      1
+     ],
+     [
+      0,
+      8,
+      0,
+      39,
+      0
+     ],
+     [
+      4,
+      0,
+      4,
+      2,
+      14
+     ]
+    ],
+    "African": [
+     [
+      27,
+      8,
+      0,
+      2,
+      0
+     ],
+     [
+      1,
+      20,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      35,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      8,
+      0
+     ],
+     [
+      2,
+      1,
+      0,
+      0,
+      3
+     ]
+    ]
+   }
+  },
+  "logreg|without_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.864,
+     "balanced_accuracy": 0.857,
+     "recall": {
+      "LumA": 0.86,
+      "LumB": 0.78,
+      "Basal": 0.961,
+      "Her2": 0.958,
+      "Normal": 0.727
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.891,
+     "balanced_accuracy": 0.857,
+     "recall": {
+      "LumA": 0.893,
+      "LumB": 0.822,
+      "Basal": 1.0,
+      "Her2": 1.0,
+      "Normal": 0.571
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.844,
+     "balanced_accuracy": 0.844,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.833,
+      "Basal": 0.9,
+      "Her2": 0.667,
+      "Normal": 1.0
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.884,
+     "balanced_accuracy": 0.859,
+     "recall": {
+      "LumA": 0.882,
+      "LumB": 0.853,
+      "Basal": 0.965,
+      "Her2": 0.872,
+      "Normal": 0.722
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.89,
+     "balanced_accuracy": 0.86,
+     "recall": {
+      "LumA": 0.894,
+      "LumB": 0.852,
+      "Basal": 0.972,
+      "Her2": 0.872,
+      "Normal": 0.708
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.907,
+     "balanced_accuracy": 0.873,
+     "recall": {
+      "LumA": 0.838,
+      "LumB": 1.0,
+      "Basal": 0.971,
+      "Her2": 0.889,
+      "Normal": 0.667
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.894,
+      407
+     ],
+     "African": [
+      0.838,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.852,
+      149
+     ],
+     "African": [
+      1.0,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.972,
+      107
+     ],
+     "African": [
+      0.971,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.872,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.708,
+      24
+     ],
+     "African": [
+      0.667,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      364,
+      29,
+      0,
+      5,
+      9
+     ],
+     [
+      15,
+      127,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      104,
+      3,
+      0
+     ],
+     [
+      0,
+      6,
+      0,
+      41,
+      0
+     ],
+     [
+      3,
+      1,
+      2,
+      1,
+      17
+     ]
+    ],
+    "African": [
+     [
+      31,
+      5,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      21,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      34,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      8,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      4
+     ]
+    ]
+   }
+  },
+  "rf|without_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.898,
+     "balanced_accuracy": 0.899,
+     "recall": {
+      "LumA": 0.867,
+      "LumB": 0.915,
+      "Basal": 0.98,
+      "Her2": 0.917,
+      "Normal": 0.818
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.918,
+     "balanced_accuracy": 0.922,
+     "recall": {
+      "LumA": 0.893,
+      "LumB": 0.933,
+      "Basal": 1.0,
+      "Her2": 0.929,
+      "Normal": 0.857
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.844,
+     "balanced_accuracy": 0.764,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.833,
+      "Basal": 1.0,
+      "Her2": 0.667,
+      "Normal": 0.5
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.895,
+     "balanced_accuracy": 0.833,
+     "recall": {
+      "LumA": 0.904,
+      "LumB": 0.883,
+      "Basal": 0.977,
+      "Her2": 0.846,
+      "Normal": 0.556
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.905,
+     "balanced_accuracy": 0.834,
+     "recall": {
+      "LumA": 0.926,
+      "LumB": 0.879,
+      "Basal": 0.972,
+      "Her2": 0.809,
+      "Normal": 0.583
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.852,
+     "balanced_accuracy": 0.777,
+     "recall": {
+      "LumA": 0.757,
+      "LumB": 0.905,
+      "Basal": 1.0,
+      "Her2": 0.889,
+      "Normal": 0.333
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.926,
+      407
+     ],
+     "African": [
+      0.757,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.879,
+      149
+     ],
+     "African": [
+      0.905,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.972,
+      107
+     ],
+     "African": [
+      1.0,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.809,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.583,
+      24
+     ],
+     "African": [
+      0.333,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      377,
+      24,
+      0,
+      2,
+      4
+     ],
+     [
+      15,
+      131,
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      1,
+      104,
+      1,
+      1
+     ],
+     [
+      2,
+      7,
+      0,
+      38,
+      0
+     ],
+     [
+      5,
+      0,
+      3,
+      2,
+      14
+     ]
+    ],
+    "African": [
+     [
+      28,
+      8,
+      0,
+      1,
+      0
+     ],
+     [
+      2,
+      19,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      35,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      8,
+      0
+     ],
+     [
+      2,
+      1,
+      0,
+      1,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "sample_size": {
+  "logreg|European_76": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.834,
+     "balanced_accuracy": 0.725,
+     "recall": {
+      "LumA": 0.9,
+      "LumB": 0.678,
+      "Basal": 0.941,
+      "Her2": 0.833,
+      "Normal": 0.273
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.85,
+     "balanced_accuracy": 0.694,
+     "recall": {
+      "LumA": 0.91,
+      "LumB": 0.733,
+      "Basal": 0.969,
+      "Her2": 0.857,
+      "Normal": 0.0
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.695,
+     "recall": {
+      "LumA": 0.909,
+      "LumB": 0.333,
+      "Basal": 0.9,
+      "Her2": 0.333,
+      "Normal": 1.0
+     }
+    }
+   }
+  },
+  "logreg|African_76": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.803,
+     "balanced_accuracy": 0.725,
+     "recall": {
+      "LumA": 0.913,
+      "LumB": 0.508,
+      "Basal": 0.941,
+      "Her2": 0.625,
+      "Normal": 0.636
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.827,
+     "balanced_accuracy": 0.734,
+     "recall": {
+      "LumA": 0.91,
+      "LumB": 0.578,
+      "Basal": 0.969,
+      "Her2": 0.786,
+      "Normal": 0.429
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.688,
+     "balanced_accuracy": 0.595,
+     "recall": {
+      "LumA": 0.909,
+      "LumB": 0.167,
+      "Basal": 0.9,
+      "Her2": 0.0,
+      "Normal": 1.0
+     }
+    }
+   }
+  },
+  "rf|European_76": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.847,
+     "balanced_accuracy": 0.776,
+     "recall": {
+      "LumA": 0.893,
+      "LumB": 0.712,
+      "Basal": 0.98,
+      "Her2": 0.75,
+      "Normal": 0.545
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.859,
+     "balanced_accuracy": 0.733,
+     "recall": {
+      "LumA": 0.91,
+      "LumB": 0.756,
+      "Basal": 1.0,
+      "Her2": 0.714,
+      "Normal": 0.286
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.75,
+     "balanced_accuracy": 0.697,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.333,
+      "Basal": 1.0,
+      "Her2": 0.333,
+      "Normal": 1.0
+     }
+    }
+   }
+  },
+  "rf|African_76": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.831,
+     "balanced_accuracy": 0.819,
+     "recall": {
+      "LumA": 0.86,
+      "LumB": 0.644,
+      "Basal": 0.98,
+      "Her2": 0.792,
+      "Normal": 0.818
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.832,
+     "balanced_accuracy": 0.832,
+     "recall": {
+      "LumA": 0.852,
+      "LumB": 0.667,
+      "Basal": 1.0,
+      "Her2": 0.786,
+      "Normal": 0.857
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.781,
+     "balanced_accuracy": 0.633,
+     "recall": {
+      "LumA": 1.0,
+      "LumB": 0.333,
+      "Basal": 1.0,
+      "Her2": 0.333,
+      "Normal": 0.5
+     }
+    }
+   }
+  }
+ },
+ "reweighting": {
+  "african_weight": 6.76,
+  "logreg|without_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.868,
+     "balanced_accuracy": 0.84,
+     "recall": {
+      "LumA": 0.88,
+      "LumB": 0.763,
+      "Basal": 0.961,
+      "Her2": 0.958,
+      "Normal": 0.636
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.886,
+     "balanced_accuracy": 0.826,
+     "recall": {
+      "LumA": 0.902,
+      "LumB": 0.8,
+      "Basal": 1.0,
+      "Her2": 1.0,
+      "Normal": 0.429
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.862,
+     "recall": {
+      "LumA": 0.909,
+      "LumB": 0.833,
+      "Basal": 0.9,
+      "Her2": 0.667,
+      "Normal": 1.0
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.884,
+     "balanced_accuracy": 0.855,
+     "recall": {
+      "LumA": 0.888,
+      "LumB": 0.832,
+      "Basal": 0.965,
+      "Her2": 0.897,
+      "Normal": 0.694
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.89,
+     "balanced_accuracy": 0.854,
+     "recall": {
+      "LumA": 0.899,
+      "LumB": 0.839,
+      "Basal": 0.972,
+      "Her2": 0.894,
+      "Normal": 0.667
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.889,
+     "balanced_accuracy": 0.858,
+     "recall": {
+      "LumA": 0.811,
+      "LumB": 0.952,
+      "Basal": 0.971,
+      "Her2": 0.889,
+      "Normal": 0.667
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.899,
+      407
+     ],
+     "African": [
+      0.811,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.839,
+      149
+     ],
+     "African": [
+      0.952,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.972,
+      107
+     ],
+     "African": [
+      0.971,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.894,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.667,
+      24
+     ],
+     "African": [
+      0.667,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      366,
+      29,
+      0,
+      3,
+      9
+     ],
+     [
+      18,
+      125,
+      0,
+      6,
+      0
+     ],
+     [
+      0,
+      0,
+      104,
+      3,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      42,
+      0
+     ],
+     [
+      4,
+      1,
+      2,
+      1,
+      16
+     ]
+    ],
+    "African": [
+     [
+      30,
+      6,
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      20,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      34,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      8,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      4
+     ]
+    ]
+   }
+  },
+  "rf|without_pam50": {
+   "test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.898,
+     "balanced_accuracy": 0.893,
+     "recall": {
+      "LumA": 0.887,
+      "LumB": 0.864,
+      "Basal": 0.98,
+      "Her2": 0.917,
+      "Normal": 0.818
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.909,
+     "balanced_accuracy": 0.908,
+     "recall": {
+      "LumA": 0.91,
+      "LumB": 0.844,
+      "Basal": 1.0,
+      "Her2": 0.929,
+      "Normal": 0.857
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.844,
+     "balanced_accuracy": 0.764,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.833,
+      "Basal": 1.0,
+      "Her2": 0.667,
+      "Normal": 0.5
+     }
+    }
+   },
+   "oof": {
+    "all": {
+     "n": 981,
+     "accuracy": 0.894,
+     "balanced_accuracy": 0.839,
+     "recall": {
+      "LumA": 0.91,
+      "LumB": 0.858,
+      "Basal": 0.971,
+      "Her2": 0.846,
+      "Normal": 0.611
+     }
+    },
+    "European": {
+     "n": 734,
+     "accuracy": 0.898,
+     "balanced_accuracy": 0.834,
+     "recall": {
+      "LumA": 0.926,
+      "LumB": 0.846,
+      "Basal": 0.963,
+      "Her2": 0.809,
+      "Normal": 0.625
+     }
+    },
+    "African": {
+     "n": 108,
+     "accuracy": 0.861,
+     "balanced_accuracy": 0.81,
+     "recall": {
+      "LumA": 0.757,
+      "LumB": 0.905,
+      "Basal": 1.0,
+      "Her2": 0.889,
+      "Normal": 0.5
+     }
+    }
+   },
+   "oof_within_subtype": {
+    "LumA": {
+     "European": [
+      0.926,
+      407
+     ],
+     "African": [
+      0.757,
+      37
+     ]
+    },
+    "LumB": {
+     "European": [
+      0.846,
+      149
+     ],
+     "African": [
+      0.905,
+      21
+     ]
+    },
+    "Basal": {
+     "European": [
+      0.963,
+      107
+     ],
+     "African": [
+      1.0,
+      35
+     ]
+    },
+    "Her2": {
+     "European": [
+      0.809,
+      47
+     ],
+     "African": [
+      0.889,
+      9
+     ]
+    },
+    "Normal": {
+     "European": [
+      0.625,
+      24
+     ],
+     "African": [
+      0.5,
+      6
+     ]
+    }
+   },
+   "oof_confusion": {
+    "labels": [
+     "LumA",
+     "LumB",
+     "Basal",
+     "Her2",
+     "Normal"
+    ],
+    "European": [
+     [
+      377,
+      22,
+      0,
+      3,
+      5
+     ],
+     [
+      19,
+      126,
+      0,
+      4,
+      0
+     ],
+     [
+      0,
+      1,
+      103,
+      2,
+      1
+     ],
+     [
+      0,
+      9,
+      0,
+      38,
+      0
+     ],
+     [
+      5,
+      0,
+      3,
+      1,
+      15
+     ]
+    ],
+    "African": [
+     [
+      28,
+      8,
+      0,
+      1,
+      0
+     ],
+     [
+      2,
+      19,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      35,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      8,
+      0
+     ],
+     [
+      2,
+      1,
+      0,
+      0,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "recurrence": {
+  "n": 967,
+  "events": 128,
+  "events_by_ancestry": {
+   "African": 18,
+   "European": 98,
+   "Other/missing": 12
+  },
+  "n_pcs": 10,
+  "c_index": {
+   "clinical": {
+    "all": 0.668,
+    "European": {
+     "c": 0.663,
+     "ci95": [
+      0.603,
+      0.722
+     ]
+    },
+    "African": {
+     "c": 0.757,
+     "ci95": [
+      0.613,
+      0.881
+     ]
+    }
+   },
+   "expression": {
+    "all": 0.609,
+    "European": {
+     "c": 0.59,
+     "ci95": [
+      0.525,
+      0.661
+     ]
+    },
+    "African": {
+     "c": 0.63,
+     "ci95": [
+      0.52,
+      0.741
+     ]
+    }
+   },
+   "expression+clinical": {
+    "all": 0.695,
+    "European": {
+     "c": 0.676,
+     "ci95": [
+      0.611,
+      0.735
+     ]
+    },
+    "African": {
+     "c": 0.799,
+     "ci95": [
+      0.666,
+      0.906
+     ]
+    }
+   }
+  }
+ },
+ "bcause": {
+  "n": 298,
+  "genes": 5000,
+  "logreg": {
+   "params": {
+    "logisticregression__C": 0.001
+   },
+   "tcga_test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.885,
+     "balanced_accuracy": 0.908,
+     "recall": {
+      "LumA": 0.873,
+      "LumB": 0.797,
+      "Basal": 0.961,
+      "Her2": 1.0,
+      "Normal": 0.909
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.9,
+     "balanced_accuracy": 0.912,
+     "recall": {
+      "LumA": 0.902,
+      "LumB": 0.8,
+      "Basal": 1.0,
+      "Her2": 1.0,
+      "Normal": 0.857
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.938,
+     "balanced_accuracy": 0.962,
+     "recall": {
+      "LumA": 0.909,
+      "LumB": 1.0,
+      "Basal": 0.9,
+      "Her2": 1.0,
+      "Normal": 1.0
+     }
+    }
+   },
+   "tcga_test_triple_negative_pct_basal": {
+    "European": [
+     83.9,
+     31
+    ],
+    "African": [
+     75.0,
+     4
+    ]
+   },
+   "bcause_pct_called": {
+    "LumA": 4.0,
+    "LumB": 2.0,
+    "Basal": 79.9,
+    "Her2": 2.0,
+    "Normal": 12.1
+   },
+   "bcause_pct_basal_by_batch": {
+    "batch1": [
+     85.7,
+     105
+    ],
+    "batch2": [
+     76.7,
+     193
+    ]
+   }
+  },
+  "rf": {
+   "params": {
+    "max_features": 0.05,
+    "min_samples_leaf": 5
+   },
+   "tcga_test": {
+    "all": {
+     "n": 295,
+     "accuracy": 0.885,
+     "balanced_accuracy": 0.907,
+     "recall": {
+      "LumA": 0.847,
+      "LumB": 0.881,
+      "Basal": 0.98,
+      "Her2": 0.917,
+      "Normal": 0.909
+     }
+    },
+    "European": {
+     "n": 220,
+     "accuracy": 0.905,
+     "balanced_accuracy": 0.912,
+     "recall": {
+      "LumA": 0.885,
+      "LumB": 0.889,
+      "Basal": 1.0,
+      "Her2": 0.929,
+      "Normal": 0.857
+     }
+    },
+    "African": {
+     "n": 32,
+     "accuracy": 0.875,
+     "balanced_accuracy": 0.864,
+     "recall": {
+      "LumA": 0.818,
+      "LumB": 0.833,
+      "Basal": 1.0,
+      "Her2": 0.667,
+      "Normal": 1.0
+     }
+    }
+   },
+   "tcga_test_triple_negative_pct_basal": {
+    "European": [
+     83.9,
+     31
+    ],
+    "African": [
+     100.0,
+     4
+    ]
+   },
+   "bcause_pct_called": {
+    "LumA": 4.4,
+    "LumB": 0.0,
+    "Basal": 72.1,
+    "Her2": 2.0,
+    "Normal": 21.5
+   },
+   "bcause_pct_basal_by_batch": {
+    "batch1": [
+     70.5,
+     105
+    ],
+    "batch2": [
+     73.1,
+     193
+    ]
+   }
+  }
+ }
+}

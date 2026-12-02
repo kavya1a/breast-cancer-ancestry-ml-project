@@ -1,0 +1,183 @@
+{
+ "gse268851": {
+  "n": 253,
+  "by_race": {
+   "Black": 128,
+   "White": 125
+  },
+  "shared_genes": 15458,
+  "pam50_in_shared": 49,
+  "sanity_median_rank": {
+   "TCGA LumA": {
+    "ESR1": 0.99,
+    "SPDEF": 0.97,
+    "AGR2": 0.99,
+    "FOXC1": 0.69,
+    "EN1": 0.45,
+    "SFRP1": 0.89
+   },
+   "TCGA Basal": {
+    "ESR1": 0.63,
+    "SPDEF": 0.64,
+    "AGR2": 0.56,
+    "FOXC1": 0.95,
+    "EN1": 0.92,
+    "SFRP1": 0.99
+   },
+   "GSE268851": {
+    "ESR1": 0.7,
+    "SPDEF": 0.44,
+    "AGR2": 0.48,
+    "FOXC1": 0.91,
+    "EN1": 0.74,
+    "SFRP1": 0.91
+   }
+  },
+  "logreg": {
+   "pct_called": {
+    "Black": {
+     "LumA": 0.8,
+     "LumB": 0.8,
+     "Basal": 63.3,
+     "Her2": 5.5,
+     "Normal": 29.7
+    },
+    "White": {
+     "LumA": 0.8,
+     "LumB": 0.8,
+     "Basal": 57.6,
+     "Her2": 6.4,
+     "Normal": 34.4
+    }
+   },
+   "tcga_test_tn_pct_basal": 77.8,
+   "basal_black_vs_white_fisher_p": 0.371
+  },
+  "rf": {
+   "pct_called": {
+    "Black": {
+     "LumA": 2.3,
+     "LumB": 0.0,
+     "Basal": 63.3,
+     "Her2": 3.9,
+     "Normal": 30.5
+    },
+    "White": {
+     "LumA": 3.2,
+     "LumB": 0.0,
+     "Basal": 57.6,
+     "Her2": 6.4,
+     "Normal": 32.8
+    }
+   },
+   "tcga_test_tn_pct_basal": 80.0,
+   "basal_black_vs_white_fisher_p": 0.371
+  }
+ },
+ "adjusted_error": {
+  "logreg": {
+   "crude_OR": 0.82,
+   "crude_ci": [
+    0.41,
+    1.64
+   ],
+   "crude_p": 0.579,
+   "adjusted_OR": 0.85,
+   "adjusted_ci": [
+    0.41,
+    1.74
+   ],
+   "adjusted_p": 0.654,
+   "n": 842,
+   "wrong": 91
+  },
+  "rf": {
+   "crude_OR": 1.65,
+   "crude_ci": [
+    0.92,
+    2.96
+   ],
+   "crude_p": 0.094,
+   "adjusted_OR": 1.81,
+   "adjusted_ci": [
+    0.96,
+    3.41
+   ],
+   "adjusted_p": 0.068,
+   "n": 842,
+   "wrong": 86
+  }
+ },
+ "cox": {
+  "crude": {
+   "african": {
+    "HR": 1.16,
+    "ci": [
+     0.7,
+     1.92
+    ],
+    "p": 0.568
+   }
+  },
+  "adjusted": {
+   "african": {
+    "HR": 1.15,
+    "ci": [
+     0.69,
+     1.94
+    ],
+    "p": 0.592
+   },
+   "LumB": {
+    "HR": 1.09,
+    "ci": [
+     0.66,
+     1.79
+    ],
+    "p": 0.739
+   },
+   "Basal": {
+    "HR": 1.51,
+    "ci": [
+     0.9,
+     2.54
+    ],
+    "p": 0.117
+   },
+   "Her2": {
+    "HR": 2.1,
+    "ci": [
+     1.13,
+     3.89
+    ],
+    "p": 0.018
+   },
+   "Normal": {
+    "HR": 1.59,
+    "ci": [
+     0.67,
+     3.74
+    ],
+    "p": 0.291
+   },
+   "age10": {
+    "HR": 1.03,
+    "ci": [
+     0.9,
+     1.19
+    ],
+    "p": 0.655
+   },
+   "late_stage": {
+    "HR": 3.06,
+    "ci": [
+     2.09,
+     4.48
+    ],
+    "p": 0.0
+   }
+  },
+  "n": 832,
+  "events": 116
+ }
+}

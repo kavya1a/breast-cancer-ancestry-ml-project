@@ -1,0 +1,12 @@
+# Data stays out of the repo (public sources, re-downloadable)
+tcga_brca_outputs/
+raw_data/
+bcause/
+gse268851/
+results/predictions/
+*.zip
+*.csv
+*.csv.gz
+*.txt.gz
+.DS_Store
+__pycache__/

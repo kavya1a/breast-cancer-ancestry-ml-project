@@ -1,0 +1,6 @@
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+lifelines==0.30.3
+statsmodels==0.15.0
