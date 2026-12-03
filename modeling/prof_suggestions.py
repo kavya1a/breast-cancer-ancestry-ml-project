@@ -8,7 +8,7 @@ B. Confounders (17 Nov: "tumor subtype distribution, clinical characteristics, a
    B1. Is a patient's subtype call more often wrong with African ancestry once subtype, age and
        stage are held fixed? Logistic regression of "wrong" on those, using out-of-fold calls.
    B2. Recurrence: does ancestry predict progression after subtype, age and stage? Cox model.
-Run: .venv-bio/bin/python -I prof_suggestions.py <project dir>
+Run: python modeling/prof_suggestions.py <data folder>
 """
 import os, sys, gzip, json, warnings
 import numpy as np

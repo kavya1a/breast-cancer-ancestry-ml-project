@@ -1,0 +1,50 @@
+{
+ "logreg|reweighted_without_pam50": {
+  "gap_balanced_acc": -0.004,
+  "ci95": [
+   -0.106,
+   0.112
+  ],
+  "gap_accuracy": 0.001
+ },
+ "logreg|with_pam50": {
+  "gap_balanced_acc": 0.003,
+  "ci95": [
+   -0.099,
+   0.111
+  ],
+  "gap_accuracy": -0.004
+ },
+ "logreg|without_pam50": {
+  "gap_balanced_acc": -0.013,
+  "ci95": [
+   -0.116,
+   0.1
+  ],
+  "gap_accuracy": -0.018
+ },
+ "rf|reweighted_without_pam50": {
+  "gap_balanced_acc": 0.024,
+  "ci95": [
+   -0.096,
+   0.143
+  ],
+  "gap_accuracy": 0.037
+ },
+ "rf|with_pam50": {
+  "gap_balanced_acc": 0.024,
+  "ci95": [
+   -0.09,
+   0.144
+  ],
+  "gap_accuracy": 0.037
+ },
+ "rf|without_pam50": {
+  "gap_balanced_acc": 0.057,
+  "ci95": [
+   -0.057,
+   0.17
+  ],
+  "gap_accuracy": 0.053
+ }
+}

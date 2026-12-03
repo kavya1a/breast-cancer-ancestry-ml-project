@@ -1,4 +1,4 @@
-"""Kavya's part of the ECBME4060 project: the models (team README "BY ROLE → Kavya (Models)").
+"""Subtype and recurrence models (modeling part of the team plan).
 
 1. Subtype model: logistic regression (baseline) + random forest, tuned on training patients only.
 2. The same without the PAM50 genes.
@@ -9,7 +9,7 @@
 
 Everything uses the team's split/folds. Scaling and tuning sit inside a Pipeline, so they are fit
 on training rows only. Predictions go to predictions/ in one long format for Karma's grading.
-Run: .venv-bio/bin/python -I models.py <project dir>
+Run: python modeling/models.py <data folder>
 """
 import os, sys, json, warnings
 import numpy as np

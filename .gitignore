@@ -10,3 +10,4 @@ results/predictions/
 *.txt.gz
 .DS_Store
 __pycache__/
+!predictions/*.csv
