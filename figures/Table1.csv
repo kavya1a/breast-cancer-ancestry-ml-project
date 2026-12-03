@@ -1,0 +1,15 @@
+Characteristic,European (n = 734),African (n = 108),Other/missing (n = 139),p-value
+"Age, median (IQR)",59 (50–68),54 (46–64),54 (47–64),0.002
+"PAM50 subtype, n (%)",,,,<0.001
+Luminal A,407 (55%),37 (34%),55 (40%),
+Luminal B,149 (20%),21 (19%),27 (19%),
+Basal-like,107 (15%),35 (32%),29 (21%),
+HER2-enriched,47 (6%),9 (8%),22 (16%),
+Normal-like,24 (3%),6 (6%),6 (4%),
+"Stage III–IV, n (%)*",184 (25%),20 (19%),29 (21%),0.18
+"ER-negative, n (%)",134 (18%),36 (33%),47 (34%),<0.001
+"PR-negative, n (%)",203 (28%),47 (44%),59 (42%),0.002
+"HER2-positive, n (%)",121 (16%),13 (12%),27 (19%),0.55
+"Triple-negative, n (%)",87 (12%),26 (24%),31 (22%),<0.001
+"Progression events, n (%)",98 (13%),18 (17%),12 (9%),0.43
+"Follow-up, median months",27.1,22.1,18.4,
