@@ -11,3 +11,4 @@ results/predictions/
 .DS_Store
 __pycache__/
 !predictions/*.csv
+!figures/*.csv
