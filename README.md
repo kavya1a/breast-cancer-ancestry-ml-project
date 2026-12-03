@@ -1,6 +1,6 @@
-# Ancestry and ML models for breast cancer subtype and recurrence (TCGA)
+# Breast Cancer Ancestry ML Project
 
-ECBME4060 final project, team 2.
+Intro to Genomic Information Science & Technology, final project (team 2).
 Alekhya Kosuru (ak5495), Kavya Amrutham (ka3041), Karma Williams (kjw2176), Reece Ollivierre (reo2118).
 
 ## Layout
