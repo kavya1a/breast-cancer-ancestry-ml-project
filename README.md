@@ -5,7 +5,7 @@ Alekhya Kosuru (ak5495), Kavya Amrutham (ka3041), Karma Williams (kjw2176), Reec
 
 ## Layout
 - `data_prep/data_prep.ipynb`: builds the team's prepared data from public sources. It downloads TCGA breast cancer (cBioPortal brca_tcga_pan_can_atlas_2018, plus brca_tcga for ER/PR/HER2) and B-CAUSE (figshare). It then defines the cohort (981 patients), labels (PAM50 subtype, PFS, genetic ancestry, race) and confounders; makes the 70/30 split stratified by subtype × ancestry, the two sets of 5-fold CV folds (fold_subtype, fold_recurrence) and the 76-patient European downsample; selects genes on training patients only; builds Table 1 and the hospital-site check; and ranks TCGA and B-CAUSE genes on a shared scale. Writes tcga_brca_outputs/ (13 files; README inside) and raw_data/.
-- `figures/`: cohort flowchart (Figure 1) and Table 1 for the report.
+- `figures/`: cohort flowchart (Figure 1) and Table 1, fig1_ancestry_performance.png, fig2_confusion_by_ancestry.png, scorecard.csv for the report.
 - `modeling/models.py`: subtype models (logistic regression, random forest) with and without the PAM50 genes, the 76 vs 76 sample-size test, ancestry reweighting, Cox recurrence models (C-index by ancestry), and the B-CAUSE check.
 - `modeling/prof_suggestions.py`: GSE268851 outside check (Black vs White triple-negative tumors), error odds by ancestry adjusted for subtype, age and stage, and a Cox model of ancestry adjusted for the same.
 - `modeling/gap_bootstrap.py`: 95% bootstrap interval for the European minus African gap in balanced accuracy.
