@@ -14,6 +14,11 @@ Alekhya Kosuru (ak5495), Kavya Amrutham (ka3041), Karma Williams (kjw2176), Reec
   - `subtype_predictions.csv`: one row per patient per model. Columns: patient_id, model (logreg or rf), setting (with_pam50, without_pam50, trained_on_European_76, trained_on_African_76, reweighted_without_pam50), split (test, or oof = out-of-fold by fold_subtype), true, pred, ancestry, race, prob_LumA to prob_Normal.
   - `recurrence_cox_*.csv`: out-of-fold risk score per patient (fold_recurrence), with pfs_months, pfs_event, ancestry, fold.
   - `bcause_*.csv`, `gse268851_*.csv`: the subtype called for each outside tumor.
+- `evaluation/`: evaluation of subtype predictions and outside checks.
+  - commands to run:
+    - python evaluation/evaluate.py --group ancestry     # main analysis
+    - python evaluation/evaluate.py --group race         # backup analysis
+    - python evaluation/outside_checks.py                # GSE268851 + B-CAUSE batches
 
 ## Data (not in the repo)
 Put these in one folder and pass it to each script:
